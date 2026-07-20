@@ -217,7 +217,7 @@ Containerized a **Flask & MySQL** two-tier app with Docker for environment parit
 ## 📊 GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Harshil-kumar-4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://avatars.githubusercontent.com/u/132222500?v=4" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harshil-kumar-4&theme=tokyonight&hide_border=true" height="165"/>
 </div>
 
