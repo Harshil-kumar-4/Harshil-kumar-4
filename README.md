@@ -267,22 +267,12 @@ I write to develop and communicate mental models behind the systems I build, not
 
 <div align="center">
 
-<a href="https://github.com/Harshil-kumar-4">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Harshil-kumar-4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/Harshil-kumar-4">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshil-kumar-4&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</a>
+
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Harshil-kumar-4&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshil-kumar-4&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
-
-<br/>
 
 <!-- Contribution snake: needs .github/workflows/snake.yml (included) -->
 <picture>
