@@ -1,759 +1,314 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F172A,100:0B2239&height=220&section=header&text=HARSHIL%20KUMAR&fontSize=46&fontColor=E2E8F0&animation=fadeIn&fontAlignY=38&desc=Associate%20Software%20Engineer%20%E2%80%94%20DevOps%20%C2%B7%20Cloud%20%C2%B7%20SRE&descAlignY=58&descSize=17&descColor=38BDF8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Harshil%20Kumar%20Pindikuru&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cloud%20Infrastructure%20%C2%B7%20Applied%20AI%20%C2%B7%20Platform%20Engineering&descSize=16&descAlignY=58" alt="Harshil Kumar Pindikuru banner" width="100%"/>
+
+<a href="https://github.com/Harshil-kumar-4">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3B9EFF&center=true&vCenter=true&width=760&height=50&lines=Designing+deterministic%2C+guardrail-first+tools;AI+reasons.+Deterministic+systems+calculate.;Policies+and+safety+gates+decide.;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Terraform+%C2%B7+LangGraph" alt="Typing animation" />
+</a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=cloud.optimize(cost%3D%2413%2C400%2B%2Fyear)%3B;finops.recommend(guardrails%3DTrue)%3B;infra.deploy(zero_trust%3DTrue)%3B;sre.debug(telemetry%3DKQL)%3B;agents.build(langgraph%3DTrue)%3B" alt="Typing SVG"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://harshil-kumar-4.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-kumar-pindikuru-267b12250/)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Read-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://harshils.hashnode.dev/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshilkumarpindikuru@gmail.com)
 
-<br/><br/>
+<br/>
 
-
-<a href="https://www.linkedin.com/in/harshil-kumar-pindikuru-267b12250/">
-<img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-&nbsp;
-<a href="https://harshil-kumar-4.github.io/portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8"/>
-</a>
-&nbsp;
-<a href="https://harshils.hashnode.dev/">
-<img src="https://img.shields.io/badge/Blog-0F172A?style=for-the-badge&logo=hashnode&logoColor=38BDF8"/>
-</a>
-&nbsp;
-<a href="mailto:harshilkumarpindikuru@gmail.com">
-<img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Harshil-kumar-4&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
+[![AZ-104](https://img.shields.io/badge/Microsoft_Certified-Azure_Administrator_Associate-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/Harshil-Kumar/630AF8F3C622A00E?sharingId=584F515EF0F1B0F2)
+[![AWS Academy](https://img.shields.io/badge/AWS_Academy-Cloud_Architecting_%26_Foundations-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/)
+[![Open Source](https://img.shields.io/badge/Building_in-Open_Source-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/Harshil-kumar-4/terrakit-iac)
+![Profile views](https://komarev.com/ghpvc/?username=Harshil-kumar-4&label=Profile+views&color=0e75b6&style=flat-square)
 
 </div>
-
-<br/>
 
 ---
 
-<div align="center">
+## 👋 About
 
-### `> whoami`
+I'm an Associate Software Engineer – DevOps at **CoStrategix**, working across cloud infrastructure, SRE, DevSecOps, automation, and applied AI.
 
-</div>
+I enjoy understanding why a system behaves the way it does, finding where existing workflows fall short, and turning those observations into useful engineering solutions.
 
-<table width="100%">
-<tr>
+A recurring principle in my work:
 
-<td width="60%" valign="top">
+> **AI reasons. Deterministic systems calculate. Policies and safety gates decide.**
 
-Associate Software Engineer — DevOps building **cloud infrastructure, SRE automation, DevSecOps pipelines, and agentic operational tooling**.
-
-My work sits at the intersection of:
-
-`Cloud Infrastructure` → `Automation` → `Observability` → `Production Safety` → `Agentic Systems`
-
-I started by manually analyzing real cloud infrastructure and making safe rightsizing decisions. That experience evolved into engineering a **multi-cloud FinOps agent** that attempts to encode the same production judgment into an automated system.
-
-> **Infrastructure should be secure by default, observable by design, and boring in production.**
->
-> Automation should not just know **what** to do — it should know **when not to act**.
-
-</td>
-
-<td width="40%" valign="top">
-
-### `> profile.yaml`
-
-```yaml
-role: Associate Software Engineer
-company: CoStrategix
-
-focus:
-  - Cloud Infrastructure
-  - DevSecOps
-  - SRE Automation
-  - FinOps
-  - Agentic AI
-
-primary_cloud: Azure
-
-automation:
-  - Python
-  - Bash
-  - Terraform
-  - Bicep
-  - LangGraph
-
-observability:
-  - KQL
-  - Azure Monitor
-  - Prometheus
-  - Grafana
-
-currently_exploring:
-  - AIOps
-  - AI Observability
-  - Agentic Infrastructure
+```mermaid
+flowchart LR
+    A([🧠 AI reasons<br/>investigate & explain]) --> B([🧮 Deterministic code calculates<br/>costs & numbers])
+    B --> C{{🛡️ Policy & safety gates decide<br/>fail-closed}}
+    C -->|safe| D([✅ Act])
+    C -->|unsafe or uncertain| E([⛔ Block])
+    style A fill:#1f3a5f,stroke:#3b9eff,color:#fff
+    style B fill:#1f4d3a,stroke:#2ea44f,color:#fff
+    style C fill:#5f3a1f,stroke:#f0883e,color:#fff
+    style D fill:#14532d,stroke:#2ea44f,color:#fff
+    style E fill:#5f1f1f,stroke:#f85149,color:#fff
 ```
 
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-### `⌁ Engineering Signal`
-
-</div>
-
-<table width="100%">
-<tr>
-
-<td width="25%" align="center" valign="top">
-
-### 💰
-
-**$13,400+**
-
-<sub>Annual cloud spend reclaimed through targeted rightsizing</sub>
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-### 📉
-
-**40%**
-
-<sub>Reduction across audited cloud resources</sub>
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-### ⚡
-
-**75–85%**
-
-<sub>LLM token reduction in FinOps decision pipeline</sub>
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-### 🏆
-
-**TOP 50**
-
-<sub>Lyzr AI Hackathon finalist with InfraTwin AI</sub>
-
-</td>
-
-</tr>
-</table>
-
-<br/>
+I'm especially interested in **Applied AI, Cloud & Platform Engineering, Forward Deployed Engineering, and Developer Experience**: roles where understanding a real problem matters as much as building the solution.
 
 ---
 
+## 📊 Engineering impact
+
 <div align="center">
 
-### `⌁ What I Actually Work On`
-
-</div>
-
-<table width="100%">
-<tr>
-
-<td width="50%" valign="top">
-
-### 🏗️ Cloud & Platform Engineering
-
-* Azure infrastructure
-* Modular Bicep templates
-* Terraform
-* Kubernetes & containers
-* Azure DevOps CI/CD
-* Repeatable environment provisioning
-* Zero-trust application architecture
-* Private Endpoints & isolated VNets
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔐 DevSecOps & Security
-
-* Semgrep
-* Trivy
-* SonarQube
-* OWASP ZAP
-* Checkov
-* Gitleaks
-* Managed Identity
-* Azure Key Vault
-* Security gates in CI/CD
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🔍 SRE & Observability
-
-* Production telemetry analysis
-* KQL investigation
-* Azure Monitor
-* Log Analytics
-* Prometheus
-* Grafana
-* Incident response
-* RCA
-* Database deadlock investigation
-* Automated incident logging
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 Agentic Automation
-
-* Python
-* LangGraph
-* Langfuse
-* Agent state machines
-* Production-safety guardrails
-* FinOps automation
-* Statistical telemetry profiling
-* Semantic caching
-* AI-assisted engineering
-
-</td>
-
-</tr>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h1>💰 $13,400+</h1>
+      <b>Annual Azure spend reclaimed</b><br/>
+      <sub>through targeted rightsizing</sub>
+    </td>
+    <td align="center" width="33%">
+      <h1>📉 ~40%</h1>
+      <b>Reduction across audited compute</b><br/>
+      <sub>resources</sub>
+    </td>
+    <td align="center" width="33%">
+      <h1>⚡ 75–85%</h1>
+      <b>Lower LLM token usage</b><br/>
+      <sub>in an agentic FinOps processing pipeline</sub>
+    </td>
+  </tr>
 </table>
 
-<br/>
+<sub><i>The cloud savings and reduction are based on the audited resources; token reduction applies to the agent's processing pipeline.</i></sub>
+
+</div>
 
 ---
 
-<div align="center">
+## 🛠️ What I work on
 
-### `⌁ Toolchain`
-
-</div>
-
-<table width="100%">
-
-<tr>
-<td width="20%"><b>☁️ Cloud & Infra</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Azure-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonaws&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Bicep-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Ansible-0F172A?style=flat-square&logo=ansible&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Podman-0F172A?style=flat-square&logo=podman&logoColor=38BDF8"/>
-
-</td>
-</tr>
-
-<tr>
-<td><b>🛡️ DevSecOps</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Semgrep-0F172A?style=flat-square&logo=semgrep&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Trivy-0F172A?style=flat-square&logo=trivy&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/SonarQube-0F172A?style=flat-square&logo=sonarqube&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/OWASP_ZAP-0F172A?style=flat-square&logo=owasp&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Checkov-0F172A?style=flat-square&logo=hashicorp&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Gitleaks-0F172A?style=flat-square&logo=git&logoColor=38BDF8"/>
-
-</td>
-</tr>
-
-<tr>
-<td><b>🤖 Automation & AI</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Langfuse-0F172A?style=flat-square&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/KQL-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8"/>
-
-</td>
-</tr>
-
-<tr>
-<td><b>📊 Observability</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Prometheus-0F172A?style=flat-square&logo=prometheus&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Grafana-0F172A?style=flat-square&logo=grafana&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Azure_Monitor-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Log_Analytics-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Key_Vault-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8"/>
-
-</td>
-</tr>
-
-<tr>
-<td><b>🚀 CI/CD</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Azure_DevOps-0F172A?style=flat-square&logo=azuredevops&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Jenkins-0F172A?style=flat-square&logo=jenkins&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=38BDF8"/>
-
-</td>
-</tr>
-
-</table>
-
-<br/>
+| | Focus | Tools |
+|---|---|---|
+| ☁️ | **Cloud & Platform Engineering** | Azure, AWS, GCP, Terraform, OpenTofu, Terragrunt, Bicep, Kubernetes, repeatable infrastructure |
+| 🤖 | **Applied AI & Agentic Systems** | Python, LangGraph, bounded agent workflows, deterministic execution, AI cost efficiency |
+| 📡 | **SRE & Observability** | KQL, Azure Monitor, telemetry analysis, incident investigation, operational automation |
+| 🔐 | **DevSecOps & Security** | Zero-trust networking, Private Endpoints, Managed Identity, Key Vault, CI/CD security gates |
+| 🧑‍💻 | **Developer Experience** | Open-source tooling, technical writing, architecture communication, simpler complex workflows |
 
 ---
 
-<div align="center">
+## 💼 Experience
 
-### `⌁ Professional Experience`
-
-</div>
-
-<table width="100%">
-<tr>
-<td>
-
-### `01` — Associate Software Engineer · DevOps
-
-**CoStrategix** · `Oct 2025 — Present`
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-#### 💰 Cost Optimization → Autonomous FinOps
-
-Manually audited live compute infrastructure and executed targeted rightsizing that reclaimed **$13,400+ in annual cloud spend**, representing a **40% reduction across audited resources**.
-
-That experience became the foundation for an autonomous multi-cloud FinOps engine built with **Python + LangGraph**, covering **Azure, Databricks and Snowflake**.
-
-**Engineering highlights**
-
-* `ProviderRegistry` abstraction for multi-cloud provider logic
-* P95 / Max statistical profiling instead of raw time-series ingestion
-* Lazy exception-log loading
-* Python-based financial calculations
-* Local semantic caching
-* **75–85% reduction in LLM token usage**
-* No reduction in decision quality
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-#### 🚨 SRE & Operational Automation
-
-* Investigated production telemetry using targeted **KQL queries**
-* Isolated recurring database deadlocks
-* Built Python automation integrating **Azure CLI + Google Docs API**
-* Automated hourly incident logging while preserving RCA data
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-#### 🔐 Zero-Trust Platform Engineering
-
-Architected and deployed a hardened 3-tier Azure application separating frontend, backend App Services and PostgreSQL Flexible Database across isolated Virtual Networks.
-
-**Security model**
-
-```text
-Internet
-   │
-   ▼
-Frontend
-   │
-   ├── Isolated VNet
-   │
-   ▼
-Backend App Services
-   │
-   ├── Private Endpoint
-   │
-   ▼
-PostgreSQL Flexible Database
-
-Secrets
-   │
-   ▼
-Managed Identity
-   │
-   ▼
-Azure Key Vault
+```mermaid
+timeline
+    title Career timeline
+    2021 - 2025 : B.Tech CSE · GITAM University
+    Apr - May 2025 : DevOps Intern · HashedIn by Deloitte
+    Oct 2025 - Present : Associate Software Engineer (DevOps) · CoStrategix
 ```
 
-No plaintext credentials. No direct public database exposure.
+### Associate Software Engineer – DevOps · CoStrategix
+`October 2025 – Present`
 
-Infrastructure and application delivery were automated using **Bicep + Azure DevOps CI/CD**.
+- Audited live Azure compute workloads and carried out targeted rightsizing, reclaiming **$13,400+ in annual cloud spend**, approximately **40% reduction** across audited resources.
+- Designed internal agentic AI workflows using **Python and LangGraph** to automate multi-source cloud telemetry analysis and operational decision support, separating LLM reasoning from deterministic calculations.
+- Built telemetry and exception-log validation workflows with **KQL and Python** to check workload stability before rightsizing decisions; crash-loop detection blocks unsafe recommendations.
+- Reduced LLM token overhead by **75–85%** through statistical profiling, selective log retrieval, Python-based financial calculations, and semantic caching.
+- Investigated production telemetry and recurring database deadlocks using KQL; developed Python automation integrating Azure CLI and Google Docs API for hourly incident logging.
+- Architected a zero-trust 3-tier Azure platform using isolated VNets, Private Endpoints, Managed Identities, Key Vault, modular Bicep, and Azure DevOps CI/CD.
+- Created reusable Azure DevOps security-scanning Task Groups and a Python utility that turns multi-scanner output into interactive HTML vulnerability reports.
 
-</td>
-</tr>
-</table>
-
+<details>
+<summary><b>DevOps Intern · HashedIn by Deloitte</b> &nbsp;<code>April 2025 – May 2025</code> &nbsp;(click to expand)</summary>
 <br/>
+
+- Provisioned and managed AWS and Azure resources while maintaining consistent containerized environments with Docker, Podman, and Kubernetes.
+- Automated CI/CD workflows using Jenkins and GitHub Actions; developed reusable Terraform configurations for infrastructure provisioning.
+
+</details>
 
 ---
 
-<div align="center">
+## 🚀 Selected builds
 
-### `⌁ Featured Builds`
+### 🧱 [Terrakit-IaC](https://github.com/Harshil-kumar-4/terrakit-iac) · Open source
 
-</div>
+**Constraint-driven multi-cloud Infrastructure-as-Code planner and portable AI Agent Skill.**
 
-<table width="100%">
+Terrakit evaluates infrastructure intent against cloud, budget, security-posture, and availability constraints before generating structured Terraform/OpenTofu and Terragrunt planning artifacts.
 
-<tr>
-<td width="100%" valign="top">
-
-## 🤖 Autonomous Multi-Cloud FinOps Engine
-
-**Python · LangGraph · Azure · Databricks · Snowflake · KQL**
-
-A production-oriented FinOps engine designed to automate cloud rightsizing while preserving the safety judgment normally applied by an experienced engineer.
-
-The most important part isn't the recommendation.
-
-It's the **decision boundary**.
-
-A KQL-powered crash-detection guardrail checks exception telemetry before a downsizing recommendation is allowed through.
-
-```text
-Telemetry
-    │
-    ▼
-Statistical Profile
-    │
-    ▼
-Candidate Detection
-    │
-    ▼
-Crash / Exception Guardrail
-    │
-    ├── Failing → BLOCK
-    │
-    └── Healthy → CONTINUE
-                    │
-                    ▼
-              Cost Analysis
-                    │
-                    ▼
-             Recommendation
+```mermaid
+flowchart LR
+    I[Infra intent] --> S[Deterministic Python solver<br/>Decimal cost math]
+    C[(Versioned cloud catalog<br/>Azure · AWS · GCP)] --> S
+    S --> G{Security posture gate<br/>fail-closed}
+    G -->|pass| P[Byte-deterministic plan artifacts<br/>Terraform / OpenTofu / Terragrunt]
+    G -->|violates constraints| X[Reject, never silently drop controls]
+    style G fill:#5f3a1f,stroke:#f0883e,color:#fff
+    style P fill:#14532d,stroke:#2ea44f,color:#fff
+    style X fill:#5f1f1f,stroke:#f85149,color:#fff
 ```
 
-**Result:** `75–85%` lower LLM token usage with no drop in decision quality.
+- Supports **Azure, AWS, and GCP** through a versioned cloud catalog.
+- Uses a deterministic Python solver and `Decimal` arithmetic for cost calculations.
+- Applies fail-closed security posture gates instead of silently removing required controls to fit a budget.
+- Generates byte-deterministic plan artifacts and includes a portable `SKILL.md` for AI coding agents.
+- Includes validation workflows for Terraform/OpenTofu and Checkov.
+
+**Interested in contributing?** Explore the repository, report edge cases, suggest catalog or blueprint improvements, or open a pull request.
+
+[![Repository](https://img.shields.io/badge/Repository-terrakit--iac-181717?style=for-the-badge&logo=github)](https://github.com/Harshil-kumar-4/terrakit-iac)
+[![Issues](https://img.shields.io/badge/Open-Issues-2ea44f?style=for-the-badge&logo=github)](https://github.com/Harshil-kumar-4/terrakit-iac/issues)
 
 <br/>
 
-<a href="https://harshil-kumar-4.github.io/portfolio/#finops">
-<img src="https://img.shields.io/badge/Explore_FinOps_Engine-38BDF8?style=for-the-badge"/>
-</a>
+### 💸 [FinOps Execution Control Plane](https://harshil-kumar-4.github.io/portfolio/#finops) · Independent product build
 
-</td>
-</tr>
+An independent system exploring how cloud rightsizing can account for workload health, deterministic financial calculations, and operational safety, not just low utilization.
 
-<tr>
-<td>
-
-## 🧩 InfraTwin AI — Agentic Cloud OS
-
-**Lyzr AI Hackathon · Top 50 Finalist**
-
-An agentic infrastructure design prototype that converts natural-language requirements into visual cloud architectures and JSON blueprints.
-
-**Architecture**
-
-```text
-Natural Language
-       │
-       ▼
- Architect Agent
-       │
-       ▼
- Detailer Agent
-       │
-       ▼
- Cloud Blueprint
-       │
-       ├──────────────┐
-       ▼              ▼
-React Flow       JSON Output
-       │
-       ▼
- Watchman Agent
-       │
-       ▼
-Drift Detection
-       │
-       ▼
-Self-Healing Simulation
+```mermaid
+flowchart LR
+    A[🧠 AI-assisted investigation] --> B[🧮 Deterministic cost calculation]
+    B --> C{🩺 Independent SRE safety check}
+    C -->|healthy workload| D[✅ Rightsizing recommendation]
+    C -->|unhealthy or uncertain telemetry| E[⛔ Fail-closed: blocked]
+    style C fill:#5f3a1f,stroke:#f0883e,color:#fff
+    style D fill:#14532d,stroke:#2ea44f,color:#fff
+    style E fill:#5f1f1f,stroke:#f85149,color:#fff
 ```
 
-**Stack:** `LangGraph` `React Flow` `Python` `Multi-Agent Systems`
+- Separates AI-assisted investigation, deterministic cost calculations, and independent SRE safety checks.
+- Uses fail-closed guardrails for unhealthy workloads and uncertain telemetry.
+- Includes an interactive simulator and architecture/product walkthrough.
+
+> **Validation note:** Implemented end-to-end and previously deployed on Google Cloud to verify agent execution and usability. The portfolio documents synthetic telemetry validation; it has not been validated against live customer workloads.
+
+[![Product story](https://img.shields.io/badge/Explore-Product_story-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white)](https://harshil-kumar-4.github.io/FinOps-story/)
+[![Simulator](https://img.shields.io/badge/Try-Portfolio_simulator-8957e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://harshil-kumar-4.github.io/portfolio/#finops)
 
 <br/>
 
-<a href="https://twin-forge-fresh-link-952m.architect.space/">
-<img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge"/>
-</a>
+### 🏗️ [InfraTwin AI](https://twin-forge-fresh-link-952m.architect.space/) · Lyzr AI Hackathon | 🏅 Top 50 finalist
 
-</td>
-</tr>
+An agentic infrastructure design prototype built with **LangGraph and React Flow**. It converts natural-language architecture prompts into interactive cloud topologies and structured JSON blueprints, with drift detection and self-healing workflow simulations.
 
-<tr>
-<td>
-
-## 🔒 Secure Enterprise 3-Tier Azure Architecture
-
-**Azure Bicep · VNets · Private Endpoints · Managed Identity · Key Vault · Azure DevOps**
-
-Zero-trust Azure architecture with isolated application tiers, private database connectivity, passwordless service authentication and infrastructure-as-code driven deployments.
-
-**Core principles**
-
-`Zero Public Database Exposure` · `Private Connectivity` · `Passwordless Authentication` · `Repeatable Infrastructure`
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-## 🛠️ Terrakit — Terraform Workspace CLI
-
-**Python · Terraform · CLI Automation**
-
-A lightweight local CLI designed to remove repetitive Terraform workspace initialization.
-
-* Standardized directory structures
-* Consistent state-file paths
-* Boilerplate HCL generation
-* Minimal external dependencies
-* Designed with future VS Code extension support
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-## 🐳 Core DevOps Representation
-
-**Flask · MySQL · Docker · Jenkins**
-
-Containerized a Flask + MySQL application for environment parity and built a Jenkins CI/CD pipeline with automated security scanning.
-
-<a href="https://github.com/Harshil-kumar-4/twotier-app">
-<img src="https://img.shields.io/badge/Application-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
-&nbsp;
-<a href="https://github.com/Harshil-kumar-4/jenkins-project">
-<img src="https://img.shields.io/badge/Jenkins_Pipeline-0F172A?style=for-the-badge&logo=jenkins&logoColor=38BDF8"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-## ☁️ End-to-End 3-Tier Azure Deployment
-
-**Azure · Azure DevOps · CI/CD**
-
-Full-stack static web application deployed to Azure with Azure DevOps managing the lifecycle from source commit through cloud hosting.
-
-<a href="https://github.com/Harshil-kumar-4/3-Tier-Application-Azure">
-<img src="https://img.shields.io/badge/View_Repository-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
-
-</td>
-</tr>
-
-</table>
+[![Live demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=rocket&logoColor=white)](https://twin-forge-fresh-link-952m.architect.space/)
 
 <br/>
+
+### 📈 [AI Reporting & Configuration Studio](https://github.com/AzentioHackathon-2026/AI-Reporting-Configuration-Studio-boomers) · Azentio AI Hackathon 2026
+
+A team-built enterprise reporting prototype for Lending, ERP, and AML workflows. It combines multi-format data ingestion, AI-assisted schema mapping, human review, data-quality quarantine, KPI dashboards, regulatory templates, and natural-language BI.
 
 ---
 
-<div align="center">
+## 🏆 Hackathons & applied builds
 
-### `⌁ AI-Assisted Engineering`
-
-</div>
-
-<table width="100%">
-<tr>
-<td>
-
-I use AI-assisted development as an **engineering accelerator**, not as a replacement for understanding the system.
-
-For the FinOps work, the important engineering ownership remains around:
-
-`Architecture` → `State Machine Design` → `Guardrails` → `Telemetry Flow` → `Debugging` → `Validation`
-
-The goal is simple:
-
-> **Use AI to increase engineering velocity without outsourcing engineering judgment.**
-
-That distinction matters especially when automation is making decisions against production infrastructure.
-
-</td>
-</tr>
-</table>
-
-<br/>
+| Event | Build | Focus |
+|---|---|---|
+| 🏅 **Lyzr AI Hackathon** · Top 50 finalist | [InfraTwin AI](https://twin-forge-fresh-link-952m.architect.space/) | Agentic infrastructure design, visual cloud topologies, drift detection |
+| 🏁 **Azentio AI Hackathon 2026** | [AI Reporting & Configuration Studio](https://github.com/AzentioHackathon-2026/AI-Reporting-Configuration-Studio-boomers) | Enterprise reporting, schema mapping, data quality, domain-aware workflows |
 
 ---
 
-<div align="center">
+## ✍️ Writing & systems thinking
 
-### `⌁ Certifications`
+I write to develop and communicate mental models behind the systems I build, not just document tool usage.
 
-</div>
+- 🍳 **[The Culinary Architecture of Agentic AI](https://harshils.hashnode.dev/series/culinary-architecture-agentic-ai)**: A multi-part systems series covering foundation models, tools, orchestration, frameworks, RAG and memory, agent communication, security, and observability.
+- 🧭 **[Understanding Before Implementation in the AI Era](https://harshils.hashnode.dev/)**: Why generating code quickly is not the same as understanding a system, and why engineering judgment still matters.
+- 🪜 **[Building Smart AI Tiers](https://harshils.hashnode.dev/beyond-the-hype-building-smart-ai-tiers-and-how-to-stay-indispensable)**: Model cascades, matching model capability to task complexity, and building more efficient AI workflows.
 
-<table width="100%">
-
-<tr>
-<th>Certification</th>
-<th>Issuer</th>
-<th>Verification</th>
-</tr>
-
-<tr>
-<td>🏅 AWS Academy — Cloud Architecting</td>
-<td>AWS Academy</td>
-<td><a href="https://www.credly.com/badges/4429060c-81f4-43d0-96bf-41c98db24343">Verify</a></td>
-</tr>
-
-<tr>
-<td>🏅 AWS Academy — Cloud Foundations</td>
-<td>AWS Academy</td>
-<td><a href="https://www.credly.com/badges/9c86501b-9aec-48b9-a614-466bda512033">Verify</a></td>
-</tr>
-
-<tr>
-<td>🏅 Jenkins for Beginners</td>
-<td>Coursera / KodeKloud</td>
-<td><a href="https://coursera.org/verify/J889OZOORASR">Verify</a></td>
-</tr>
-
-<tr>
-<td>🏅 Docker Fundamentals</td>
-<td>Coursera / LearnKarts</td>
-<td><a href="https://coursera.org/verify/LDU6PJBEDWUK">Verify</a></td>
-</tr>
-
-</table>
-
-<br/>
+[![Read on Hashnode](https://img.shields.io/badge/Read_more_on-Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://harshils.hashnode.dev/)
 
 ---
 
-<div align="center">
+## 🎓 Certifications & education
 
-### `⌁ Education`
+| Certification | Issuer |
+|---|---|
+| **[Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/Harshil-Kumar/630AF8F3C622A00E?sharingId=584F515EF0F1B0F2)** | Microsoft |
+| **[AWS Academy Graduate: Cloud Architecting](https://www.credly.com/badges/4429060c-81f4-43d0-96bf-41c98db24343)** | AWS Academy |
+| **[AWS Academy Graduate: Cloud Foundations](https://www.credly.com/badges/9c86501b-9aec-48b9-a614-466bda512033)** | AWS Academy |
+| **[Jenkins for Beginners](https://coursera.org/verify/J889OZOORASR)** | Coursera / KodeKloud |
+| **[Docker Fundamentals](https://coursera.org/verify/LDU6PJBEDWUK)** | Coursera / LearnKarts |
 
-**Bachelor of Technology — Computer Science & Engineering**
-
-GITAM University · `2021 — 2025`
-
-<br/>
-
-### `⌁ Languages`
-
-`English — Professional`  ·  `Hindi — Conversational`  ·  `Telugu — Native`
-
-</div>
-
-<br/>
+**🎓 B.Tech, Computer Science and Engineering** · GITAM University · 2021–2025
 
 ---
 
+## 🧰 Technology
+
 <div align="center">
 
-### `⌁ Read · Build · Automate`
-
-I write about cloud infrastructure, DevOps and the engineering ideas behind the tools I use.
-
-<br/><br/>
-
-<a href="https://harshils.hashnode.dev/">
-<img src="https://img.shields.io/badge/Read_My_Blog-0F172A?style=for-the-badge&logo=hashnode&logoColor=38BDF8"/>
-</a>
-
-</div>
+**Cloud & Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,terraform,kubernetes,docker&perline=6" alt="Cloud and infrastructure icons"/><br/>
+<img src="https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black" alt="OpenTofu"/>
+<img src="https://img.shields.io/badge/Terragrunt-5C4EE5?style=flat-square" alt="Terragrunt"/>
+<img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square" alt="Bicep"/>
 
 <br/>
+
+**Applied AI, Programming & Data**<br/>
+<img src="https://skillicons.dev/icons?i=python,bash,postgres,react&perline=6" alt="Programming icons"/><br/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Langfuse-000000?style=flat-square" alt="Langfuse"/>
+
+<br/>
+
+**SRE, Security & Delivery**<br/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,githubactions,jenkins,azurediag&perline=6" alt="SRE and delivery icons"/><br/>
+<img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square" alt="Azure Monitor"/>
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+<img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square" alt="Trivy"/>
+<img src="https://img.shields.io/badge/Semgrep-222222?style=flat-square" alt="Semgrep"/>
+
+</div>
 
 ---
 
+## 📈 GitHub activity
+
 <div align="center">
 
-### `⌁ Resume`
+<a href="https://github.com/Harshil-kumar-4">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Harshil-kumar-4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/Harshil-kumar-4">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshil-kumar-4&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+</a>
 
 <br/>
 
-<a href="HarshilKumar_Pindikuru_resume.pdf">
-<img src="https://img.shields.io/badge/📄%20VIEW%20MY%20RESUME-38BDF8?style=for-the-badge&labelColor=0F172A"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=Harshil-kumar-4&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
+<br/>
 
-<sub>Full professional experience · projects · infrastructure · certifications</sub>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshil-kumar-4&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
+
+<br/>
+
+<!-- Contribution snake: needs .github/workflows/snake.yml (included) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshil-kumar-4/Harshil-kumar-4/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshil-kumar-4/Harshil-kumar-4/output/github-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Harshil-kumar-4/Harshil-kumar-4/output/github-snake.svg"/>
+</picture>
 
 </div>
 
-<br/>
+---
+
+## 🤝 Connect
+
+I'm interested in collaborating on practical engineering problems across cloud infrastructure, applied AI, platform engineering, and developer tooling.
+
+- 🌐 **Portfolio:** [harshil-kumar-4.github.io/portfolio](https://harshil-kumar-4.github.io/portfolio/)
+- 💼 **LinkedIn:** [harshil-kumar-pindikuru](https://www.linkedin.com/in/harshil-kumar-pindikuru-267b12250/)
+- 🐙 **GitHub:** [@Harshil-kumar-4](https://github.com/Harshil-kumar-4)
+- ✍️ **Hashnode:** [harshils.hashnode.dev](https://harshils.hashnode.dev/)
+- 📧 **Email:** [harshilkumarpindikuru@gmail.com](mailto:harshilkumarpindikuru@gmail.com)
 
 <div align="center">
 
-### `> system.shutdown()`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=700&height=40&lines=Understand+the+problem.;Build+the+system.;Make+it+safer.;Share+what+you+learn." alt="Closing tagline animation"/>
 
-**Let's build infrastructure that doesn't just work — it knows how to operate.**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/harshil-kumar-pindikuru-267b12250/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-
- 
-
-<a href="mailto:harshilkumarpindikuru@gmail.com">
-<img src="https://img.shields.io/badge/Say_Hi-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2239,50:0F172A,100:0F172A&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer wave" width="100%"/>
 
 </div>
